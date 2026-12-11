@@ -292,4 +292,13 @@ The table view provides detailed order-level information with filters for Produc
 
 ```bash
 git clone https://github.com/coderrz/Project1-Sales-Analysis.git
+```
+
+## Author
+
+**Karan Kumar Chauhan**
+
+- GitHub: [@coderrzkaran18](https://github.com/coderrzkaran18)
+- LinkedIn: [Karan Chauhan](https://linkedin.com/in/krn18)`
+
 
